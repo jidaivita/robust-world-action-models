@@ -1,0 +1,141 @@
+diff --git a/configs/train.yaml b/configs/train.yaml
+index eb1f788..17cae5b 100644
+--- a/configs/train.yaml
++++ b/configs/train.yaml
+@@ -30,6 +30,8 @@ seed: 42
+ max_grad_norm: 1.0
+ weight_decay: 0.0
+ resume: null
++train_scope: dit
++strict_checkpoint_load: false
+ 
+ # wandb
+ wandb:
+diff --git a/experiments/libero/eval_libero_single.py b/experiments/libero/eval_libero_single.py
+index 62c8fa8..f77f387 100644
+--- a/experiments/libero/eval_libero_single.py
++++ b/experiments/libero/eval_libero_single.py
+@@ -115,7 +115,7 @@ def _resolve_dataset_stats_path(cfg: DictConfig) -> Path:
+ 
+ 
+ def _load_model_checkpoint(model: torch.nn.Module, ckpt: str) -> None:
+-    model.load_checkpoint(ckpt)
++    model.load_checkpoint(ckpt, strict=True)
+     logging.info("Loaded checkpoint via model.load_checkpoint: %s", ckpt)
+     return
+ 
+diff --git a/src/fastwam/models/wan22/fastwam.py b/src/fastwam/models/wan22/fastwam.py
+index f312ea0..39b2f7f 100644
+--- a/src/fastwam/models/wan22/fastwam.py
++++ b/src/fastwam/models/wan22/fastwam.py
+@@ -1208,11 +1208,20 @@ class FastWAM(torch.nn.Module):
+             payload["optimizer"] = optimizer.state_dict()
+         torch.save(payload, path)
+ 
+-    def load_checkpoint(self, path, optimizer=None):
++    def load_checkpoint(self, path, optimizer=None, *, strict=False):
+         payload = torch.load(path, map_location="cpu")
+         if "mot" in payload:
+-            self.mot.load_state_dict(payload["mot"], strict=False)
++            incompatible = self.mot.load_state_dict(payload["mot"], strict=strict)
++            self.checkpoint_validation = {
++                "path": str(path),
++                "strict": strict,
++                "mot_tensors": len(payload["mot"]),
++                "missing_keys": list(incompatible.missing_keys),
++                "unexpected_keys": list(incompatible.unexpected_keys),
++            }
+         elif "dit" in payload:
++            if strict:
++                raise ValueError("Strict FastWAM loading requires a complete `mot` checkpoint")
+             logger.warning("Loading legacy `dit` checkpoint into video expert only.")
+             self.video_expert.load_state_dict(payload["dit"], strict=False)
+         else:
+@@ -1221,6 +1230,8 @@ class FastWAM(torch.nn.Module):
+             if "proprio_encoder" in payload:
+                 self.proprio_encoder.load_state_dict(payload["proprio_encoder"], strict=True)
+             else:
++                if strict:
++                    raise ValueError("Strict FastWAM loading requires `proprio_encoder` weights")
+                 logger.warning("Checkpoint has no `proprio_encoder` weights; keeping current `proprio_encoder` params.")
+         elif "proprio_encoder" in payload:
+             logger.warning("Checkpoint contains `proprio_encoder` weights but current model has `proprio_dim=None`; ignoring.")
+diff --git a/src/fastwam/trainer.py b/src/fastwam/trainer.py
+index 5310837..a2b5dbe 100644
+--- a/src/fastwam/trainer.py
++++ b/src/fastwam/trainer.py
+@@ -16,6 +16,7 @@ from torch.optim.lr_scheduler import ConstantLR, CosineAnnealingLR, LinearLR, Se
+ from torch.utils.data import DataLoader
+ 
+ from .utils.fs import ensure_dir
++from .utils.train_scope import apply_train_scope
+ from .utils.logging_config import get_logger, setup_logging
+ from .utils.pytorch_utils import set_global_seed
+ from .utils.samplers import ResumableEpochSampler
+@@ -65,7 +66,8 @@ class Wan22Trainer:
+         logger.info(
+             "Accelerate training: distributed_type=%s zero_stage=%s world_size=%d process_index=%d cfg_mixed_precision=%s accelerator_mixed_precision=%s grad_accum=%d grad_clip=%.4f",
+             self.accelerator.distributed_type,
+-            self.accelerator.state.deepspeed_plugin.deepspeed_config.get("zero_optimization", {}).get("stage", "unknown"),
++            (self.accelerator.state.deepspeed_plugin.deepspeed_config.get("zero_optimization", {}).get("stage", "unknown")
++             if self.accelerator.state.deepspeed_plugin is not None else "none"),
+             self.accelerator.num_processes,
+             self.accelerator.process_index,
+             self.mixed_precision,
+@@ -82,10 +84,13 @@ class Wan22Trainer:
+         # Freeze non-trainable modules before optimizer/deepspeed initialization.
+         # This keeps DiT (+ optional proprio encoder) as trainable when ZeRO builds optimizer state.
+         self._apply_dit_only_train_mode(self.model)
+-        trainable_params = list(self.model.dit.parameters())
+-        proprio_encoder = getattr(self.model, "proprio_encoder", None)
+-        if proprio_encoder is not None:
+-            trainable_params.extend(list(proprio_encoder.parameters()))
++        trainable_params = [p for p in self.model.parameters() if p.requires_grad]
++        if self.accelerator.is_main_process:
++            manifest = {"scope": str(cfg.get("train_scope", "dit")),
++                        "trainable": {n: p.numel() for n, p in self.model.named_parameters() if p.requires_grad},
++                        "frozen": {n: p.numel() for n, p in self.model.named_parameters() if not p.requires_grad}}
++            Path(self.output_dir).mkdir(parents=True, exist_ok=True)
++            (Path(self.output_dir) / "trainable_parameters.json").write_text(json.dumps(manifest, indent=2))
+         self.optimizer = torch.optim.AdamW(
+             trainable_params,
+             lr=self.learning_rate,
+@@ -297,7 +302,9 @@ class Wan22Trainer:
+         if not resume_path.exists():
+             raise FileNotFoundError(f"Resume checkpoint not found: {resume}")
+         logger.info("Loading weight checkpoint only: %s", resume)
+-        self.accelerator.unwrap_model(self.model).load_checkpoint(str(resume_path), optimizer=None)
++        load_kwargs = {"strict": True} if self.cfg.get("strict_checkpoint_load", False) else {}
++        self.accelerator.unwrap_model(self.model).load_checkpoint(
++            str(resume_path), optimizer=None, **load_kwargs)
+         logger.warning("Loaded .pt weights only; optimizer/scheduler/step were not restored under ZeRO2.")
+ 
+     def _set_dit_only_train_mode(self):
+@@ -306,16 +313,8 @@ class Wan22Trainer:
+         model = self.accelerator.unwrap_model(self.model)
+         self._apply_dit_only_train_mode(model)
+ 
+-    @staticmethod
+-    def _apply_dit_only_train_mode(model):
+-        model.eval()
+-        model.requires_grad_(False)
+-        model.dit.train()
+-        model.dit.requires_grad_(True)
+-        proprio_encoder = getattr(model, "proprio_encoder", None)
+-        if proprio_encoder is not None:
+-            proprio_encoder.train()
+-            proprio_encoder.requires_grad_(True)
++    def _apply_dit_only_train_mode(self, model):
++        apply_train_scope(model, str(self.cfg.get("train_scope", "dit")))
+ 
+     @staticmethod
+     def _to_batched_eval_sample(sample):
+@@ -746,6 +745,8 @@ class Wan22Trainer:
+                         }
+                         for key, value in global_loss_metrics.items():
+                             wandb_payload[f"train/{key}"] = value
++                        with (Path(self.output_dir) / "train_metrics.jsonl").open("a") as metrics_file:
++                            metrics_file.write(json.dumps({"step": self.global_step, **wandb_payload}) + "\n")
+                         self._wandb_log(wandb_payload)
+ 
+                     if (

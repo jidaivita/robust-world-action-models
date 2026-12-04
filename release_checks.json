@@ -1,0 +1,62 @@
+{
+  "checked_utc": "2026-12-04T05:29:45.547998+00:00",
+  "source_files_parsed": 8,
+  "private_path_and_token_scan": "passed",
+  "local_document_links": "passed",
+  "result_recomputation": {
+    "total_episodes": 560,
+    "groups": {
+      "42 / clean / clean": {
+        "episodes": 70,
+        "successes": 67,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "42 / clean / mixed": {
+        "episodes": 70,
+        "successes": 69,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "42 / sensor_noise / clean": {
+        "episodes": 70,
+        "successes": 32,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "42 / sensor_noise / mixed": {
+        "episodes": 70,
+        "successes": 51,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "7 / clean / clean": {
+        "episodes": 70,
+        "successes": 67,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "7 / clean / mixed": {
+        "episodes": 70,
+        "successes": 68,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "7 / sensor_noise / clean": {
+        "episodes": 70,
+        "successes": 31,
+        "model_calls": 0,
+        "input_tokens": 0
+      },
+      "7 / sensor_noise / mixed": {
+        "episodes": 70,
+        "successes": 45,
+        "model_calls": 0,
+        "input_tokens": 0
+      }
+    }
+  },
+  "full_gpu_rerun_after_packaging": false,
+  "cpu_contract_check": "32 samples: labels, source tensors, global RNG, deterministic noise and clip brightness checks passed",
+  "pinned_upstream_patch_application": "passed"
+}

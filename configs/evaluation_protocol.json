@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-12-03T19:06:01.947199+00:00",
+  "scope": "fixed_closed_loop_robustness_test_not_official_LIBERO_Plus",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "initial_state_ids": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "modes": [
+    "first_frame"
+  ],
+  "condition_order": [
+    "clean",
+    "sensor_noise"
+  ],
+  "conditions": {
+    "clean": {
+      "kind": "identity"
+    },
+    "low_light": {
+      "kind": "brightness",
+      "factor": 0.45
+    },
+    "sensor_noise": {
+      "kind": "gaussian",
+      "sigma_uint8": 18.0
+    }
+  },
+  "model_seed": 42,
+  "perturbation_seed": 20261224,
+  "replan_steps": 10,
+  "settle_steps": 30,
+  "max_control_steps_after_settle": 400,
+  "action_horizon": 32,
+  "action_solver_steps": 10,
+  "episodes_per_mode": 140,
+  "original_checkpoint": "libero_optional_idm_2cam224.pt",
+  "checkpoint_selection": "New training seed7, both fixed at step2000; no checkpoint selection.",
+  "image_contract": "Perturb both observed cameras after the native 180-degree rotation, before resize/normalization. Leave simulator states, dynamics, action labels and success judging unchanged. Same noise at equal task/init/control_step/camera, independent of inference RNG.",
+  "camera_scope": "No physical camera perturbation in this first run. Brightness scaling is a photometric observation stress test, not a scene-light re-render.",
+  "variants": [
+    "clean",
+    "mixed"
+  ],
+  "total_test_episodes": 280,
+  "primary_comparison": "Mixed vs clean at identical 2000 optimizer steps on noise; clean condition reports retention.",
+  "planned_analysis": {
+    "cases_per_condition_and_mode": 70,
+    "primary_outcome": "Native LIBERO success with frozen controller/settings; do not select checkpoints from these outcomes",
+    "paired_ci": "Task-stratified paired bootstrap within this fixed seed7 pair,10000 resamples; all10tasks and70scene identities retained. Report seed42 andseed7 separately and their descriptive mean; do not pool shared scenes as independent observations or infer training-seed population uncertainty from two seeds.",
+    "paired_test": "Exact two-sided McNemar for the one primary comparison;other comparisons descriptive",
+    "clean_retention": "Report paired clean outcomes; no new acceptance threshold selected from these test results",
+    "gain_label": "This matched-step follow-up tests whether augmentation gains persist with equal training steps; report all outcomes even if negative"
+  },
+  "holdout_scope": "Exact same ten tasks and initial IDs33..39 as the earlier seed42 matched-step test. This repeats training, not an additional unseen-scene test. No task/pretraining holdout claim.",
+  "completion_policy": "Complete every pre-specified variant/mode/condition,including poor runs. Infrastructure failure may resume only under an explicit recorded recovery,never selectively drop failed episodes.",
+  "raw_render_audit": {
+    "initial_state_hash": "exact",
+    "raw_pixel_max_difference": 1,
+    "raw_pixel_mean_difference": 0.0001,
+    "larger_differences": "retain and investigate;do not silently substitute cases"
+  },
+  "gpu_plan": "Two single-A800 jobs, each trains one variant then evaluates all140 declared cases.",
+  "study_id": "supervisor_wam_seed7_replication"
+}

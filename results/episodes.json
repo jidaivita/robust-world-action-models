@@ -1,0 +1,4482 @@
+[
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 42
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "clean",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "clean",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 0,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 1,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 2,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 3,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 4,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 5,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 6,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 7,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 8,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 33,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 34,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 35,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 36,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": true,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 37,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 38,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  },
+  {
+    "task_id": 9,
+    "initial_state_id": 39,
+    "condition": "sensor_noise",
+    "variant": "mixed",
+    "success": false,
+    "training_seed": 7
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 161,
+      "sha256": "ee866d474920b5e945bcaa506f27a7f3c3cee756cdbcde3eb0bd96b07793d4ab"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2892,
+      "sha256": "781bc764238b0009c26cc5e5daa771d92a6a89d2e0493e8210c6ccd762e741a2"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 557,
+      "sha256": "b160e9c6e60958fd55ea5ea3a89f85dc151f377280c563ec0a2b0f11f537b309"
+    },
+    {
+      "path": "configs/evaluation_protocol.json",
+      "bytes": 3334,
+      "sha256": "9df67adb23648f5be17dbedcd1afa5d3061ddc556514d184dd91676bb658bda4"
+    },
+    {
+      "path": "configs/training_protocol.json",
+      "bytes": 2249,
+      "sha256": "267b395621000e942a1e938e253e1971401f202d2889d062fe4d294a15ad07f0"
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "bytes": 827,
+      "sha256": "5d815abf505b8d7a6ad155290d1bf2f960df778eb9b1670969f81f4b9bb5557b"
+    },
+    {
+      "path": "docs/TRAINING.md",
+      "bytes": 2434,
+      "sha256": "b21362f1bb64a4b3513e027c5e2da1b01b67191228febee00d858a3f94378d06"
+    },
+    {
+      "path": "licenses/FastWAM.LICENSE",
+      "bytes": 1210,
+      "sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92"
+    },
+    {
+      "path": "patches/FastWAM.patch",
+      "bytes": 7296,
+      "sha256": "488cc654a4c635eece669a29982cce444b397ae3312d9f570c59931db4a5997e"
+    },
+    {
+      "path": "project.json",
+      "bytes": 332,
+      "sha256": "bc9cbdeb1a8552e3eea57bfb2fecbd173d22486590344a391ebf6b7bf40e1398"
+    },
+    {
+      "path": "results/episodes.json",
+      "bytes": 85813,
+      "sha256": "aeb1e2aeb8408de838318a1de43acc0a24a3915de619046765ef878f412b3d4f"
+    },
+    {
+      "path": "results/paired_statistics.json",
+      "bytes": 1833,
+      "sha256": "092d91d6c0dadcb12fa63e7a9bdc45d78cacb6b6cd347570a7fb0ae6166b147f"
+    },
+    {
+      "path": "scripts/check_augmentation.py",
+      "bytes": 885,
+      "sha256": "76310f62dfc5a008b4850d0c1cde40c8bb9dff75e057ff3816e4829a3befc178"
+    },
+    {
+      "path": "scripts/install_upstream.py",
+      "bytes": 882,
+      "sha256": "88b8eab5b7c98895ea77a863863852bf0e17d6d3a2403e16806e61b3b0414286"
+    },
+    {
+      "path": "scripts/summarize_results.py",
+      "bytes": 668,
+      "sha256": "28ea52c8f8e78a16bec65810ffec71b89dee176faa7ae562a238462d50559da5"
+    },
+    {
+      "path": "src/evaluate.py",
+      "bytes": 9720,
+      "sha256": "87b894df55f0c72ffd0261bcff0897260faca135dcec5bad30e129163d698bc5"
+    },
+    {
+      "path": "src/train.py",
+      "bytes": 1741,
+      "sha256": "82a348d2fb7a3191fd10cfa7f0277c15d9e6ef84636c05e67ce535b8459f46c3"
+    },
+    {
+      "path": "src/train_wam_partial.py",
+      "bytes": 2397,
+      "sha256": "972edc5f3fe55a41d0f602e7cab41084ce87e14d6263fa4620e5f42c41ee522d"
+    },
+    {
+      "path": "src/wam_robust_training_data.py",
+      "bytes": 3213,
+      "sha256": "5a746b47cc0c828519b0e2e8df26b20e353f45115560d346ab7cf566f1335438"
+    },
+    {
+      "path": "src/wam_visual_perturbations.py",
+      "bytes": 2426,
+      "sha256": "818ce3af4aa084fe0f6ef11968143f132cfd64e28f5c45ebd796c08617ccfffc"
+    },
+    {
+      "path": "upstream.json",
+      "bytes": 466,
+      "sha256": "514ca45aa5a8e207328ff33ccf70a38a8fa78e1cd12241f69be88abb3814bf09"
+    },
+    {
+      "path": "release_checks.json",
+      "sha256": "5bec73e6e1da66727127041ca6b40b61bf81fcdc2224b07dcf1506aa6a84b912",
+      "bytes": 1609
+    }
+  ]
+}

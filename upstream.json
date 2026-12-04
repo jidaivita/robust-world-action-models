@@ -1,0 +1,14 @@
+{
+  "name": "FastWAM",
+  "url": "https://github.com/yuantianyuan01/FastWAM.git",
+  "revision": "7faa71108368fbb3b6885649f112af607427a2d4",
+  "patch": "patches/FastWAM.patch",
+  "patch_sha256": "488cc654a4c635eece669a29982cce444b397ae3312d9f570c59931db4a5997e",
+  "modified_files": [
+    "configs/train.yaml",
+    "experiments/libero/eval_libero_single.py",
+    "src/fastwam/models/wan22/fastwam.py",
+    "src/fastwam/trainer.py"
+  ],
+  "patch_apply_checked": true
+}

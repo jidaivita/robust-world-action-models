@@ -1,0 +1,7 @@
+{
+  "title": "Robust Action-Specialist Adaptation under Visual Corruptions",
+  "title_zh": "视觉扰动下世界动作模型的动作专家鲁棒适配",
+  "author": "Ji Dai",
+  "status": "Research software project; no publication or acceptance claimed",
+  "repository": "https://github.com/jidaivita/robust-world-action-models"
+}

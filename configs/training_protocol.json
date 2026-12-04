@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "created_utc": "2026-12-03T19:06:01.947633+00:00",
+  "scope": "One prespecified new training seed for matched-step robustness repeatability",
+  "variants": [
+    "clean",
+    "mixed"
+  ],
+  "optimizer_steps": 2000,
+  "checkpoint_candidates": [
+    2000
+  ],
+  "selection": "Only final2000 weights; no selection from development or test outcomes.",
+  "learning_rate": 3e-06,
+  "micro_batch": 1,
+  "gradient_accumulation": 4,
+  "train_seed": 7,
+  "augmentation_seed": 20261203,
+  "initialization": "published libero_optional_idm_2cam224.pt, strict load before optimizer creation",
+  "train_scope": "action_expert; video expert frozen",
+  "episode_split": "same native seed42 390 train/44 validation, checked again at runtime",
+  "normalization": "published checkpoint-matching statistics, unchanged",
+  "augmentation": {
+    "index_assignment": "SHA256(seed:index), first byte modulo4: 0/1 clean,2 brightness,3 sensor noise",
+    "brightness_factor": [
+      0.3,
+      0.8
+    ],
+    "noise_sigma_uint8_equivalent": [
+      8,
+      24
+    ],
+    "applied_to": "training video after native resize/normalization; both cameras, all frames",
+    "temporal": "brightness constant per clip; sensor noise independently sampled per pixel/frame",
+    "labels": "actions/proprio/prompts/padding fields unchanged",
+    "validation": "no training augmentation"
+  },
+  "storage": "Save final standalone model weights once, without optimizer/RNG resume state; no exact-resume claim. Training math and update count unchanged.",
+  "formal_eval": "After finite training metrics, exact episode split identity, unchanged frozen video weights, actual action updates and strict checkpoint load, evaluate all280 declared outcomes regardless of success rate.",
+  "statistics": "One new seed pair7 plus existing pair42; report per-seed comparisons and descriptive average, not a training-population confidence interval.",
+  "resource_bound": "Two one-GPU jobs, each at most3h including2000training updates and140eval episodes. Expected new final weights total24.1GB; require80GB quota free before launch.",
+  "reason": "Existing matched2000 result has one training seed. Check reproducibility without adding model modules or selecting another method."
+}
